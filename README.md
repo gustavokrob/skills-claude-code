@@ -7,7 +7,7 @@ em português e ela já sabe o passo a passo.
 |---|---|---|
 | **segundo-cerebro** | Monta a base da sua empresa numa pasta: quem você é, como fala, o que vende e por quanto, quem compra, objeções, provas. Toda IA lê essa pasta antes de trabalhar, e para de escrever com cara de IA. | "Crie o segundo cérebro da minha empresa" |
 | **deploy** | Publica qualquer projeto da sua pasta na internet, na **sua** conta da Cloudflare (grátis), com o código num repositório privado no **seu** GitHub. Site simples, site com build ou sistema com banco. | "Publique este projeto" |
-| **security-audit** | A auditoria de segurança da própria Cloudflare. Revisa o código antes de ir ao ar: senhas, formulários, login. O `deploy` oferece usar ela antes de publicar. | "Revise a segurança deste projeto" |
+| **seguranca** | Confere se nenhum token, chave ou senha ficou exposto: no código, no que vai ser publicado, no navegador e no histórico do GitHub. Para uma revisão completa, indica a [auditoria oficial da Cloudflare](https://github.com/cloudflare/security-audit-skill). O `deploy` oferece usar antes de publicar. | "Meus tokens estão expostos?" |
 
 ## Como instalar (uma frase)
 
@@ -35,8 +35,7 @@ código no seu repositório privado. Nenhuma senha passa pelo chat.
 
 ## Licença
 
-MIT: use, modifique e adapte à vontade ([LICENSE](LICENSE)). A `security-audit` é da Cloudflare, também MIT
-([SOURCE.md](skills/security-audit/SOURCE.md)).
+MIT: use, modifique e adapte à vontade ([LICENSE](LICENSE)).
 
 ---
 

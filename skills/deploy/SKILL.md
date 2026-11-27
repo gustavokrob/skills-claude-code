@@ -1,6 +1,6 @@
 ---
 name: deploy
-description: Puts any project from the user's folder on the internet, in their own free Cloudflare account, with the code saved in a private repository on their own GitHub, after offering a security review with Cloudflare's security-audit skill. Works for a plain HTML site, a built site (Vite, Astro, React, Next static export) and a Cloudflare Worker, with or without a D1 database. Covers GitHub, Cloudflare login, secrets, deploy, checking it live, updates and a custom domain. Use when the user asks to publish, deploy, "colocar no ar", "subir", "publicar", put a page or system online, save the code on GitHub, or check security before publishing.
+description: Puts any project from the user's folder on the internet, in their own free Cloudflare account, with the code saved in a private repository on their own GitHub, after offering a check that no token or secret is exposed (the seguranca skill, which points to Cloudflare's official security-audit skill for a deeper review). Works for a plain HTML site, a built site (Vite, Astro, React, Next static export) and a Cloudflare Worker, with or without a D1 database. Covers GitHub, Cloudflare login, secrets, deploy, checking it live, updates and a custom domain. Use when the user asks to publish, deploy, "colocar no ar", "subir", "publicar", put a page or system online, save the code on GitHub, or check security before publishing.
 ---
 
 # Deploy
@@ -25,15 +25,13 @@ follow those instead of this one.
 
 ## 1. Security check (offer it, first deploy)
 
-Offer, in one sentence: "Antes de publicar, quer que eu revise a segurança com a skill da Cloudflare? Leva alguns
+Offer, in one sentence: "Antes de publicar, quer que eu confira se nenhum token ou senha ficou exposto? Leva alguns
 minutos e nada sai do seu computador."
-- If yes: use the `security-audit` skill in its **guidance mode** (a focused review, no report files). Look at what can
-  hurt once it's public: secrets in the code or in files that would be published, forms and anything that writes data,
-  logins and sessions, what an API lets through, security headers. Read-only.
-- Explain the result in plain words: what is **confirmed**, how serious, the smallest fix. Fix only confirmed findings,
-  one at a time, each with the user's OK. Never send findings anywhere (no issue, no post, no upload).
-- If the `security-audit` skill isn't installed, do the same focused review yourself and say it wasn't the Cloudflare
-  skill.
+- If yes: use the `seguranca` skill. It checks the code, the files that would be published, the front-end and the git
+  history for exposed secrets, and fixes what it finds with the user's OK. If it isn't installed, do the same check
+  yourself.
+- For a deeper review (logins, forms, APIs, headers), recommend Cloudflare's official skill,
+  https://github.com/cloudflare/security-audit-skill. If it's installed, offer its focused (guidance) mode.
 - If no: go on. Don't insist.
 
 **Always, even if they skip it:** nothing secret gets published. Check that `.env`, `.dev.vars`, keys, `*.pem` and

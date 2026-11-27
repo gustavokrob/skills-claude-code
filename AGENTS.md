@@ -12,4 +12,5 @@ This repository is a set of skills, not an app. Nothing to build or run.
 
 ## Rules
 - Install only what is in `skills/`. Don't change the skills while installing.
-- `skills/security-audit/` is Cloudflare's skill, vendored unchanged (`SOURCE.md`). Never edit it.
+- Cloudflare's security-audit skill is not copied here: `skills/seguranca/` links to it
+  (https://github.com/cloudflare/security-audit-skill) and installs it only if the user asks.
