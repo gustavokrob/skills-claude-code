@@ -9,6 +9,8 @@ em português e ela já sabe o passo a passo.
 | **deploy** | Publica qualquer projeto da sua pasta na internet, na **sua** conta da Cloudflare (grátis), com o código num repositório privado no **seu** GitHub. Site simples, site com build ou sistema com banco. | "Publique este projeto" |
 | **seguranca** | Confere se nenhum token, chave ou senha ficou exposto: no código, no que vai ser publicado, no navegador e no histórico do GitHub. Para uma revisão completa, indica a [auditoria oficial da Cloudflare](https://github.com/cloudflare/security-audit-skill). O `deploy` oferece usar antes de publicar. | "Meus tokens estão expostos?" |
 
+**Veio da aula?** Os pedidos, a Bia e a skill responder-cliente estão na pasta [`aula`](aula).
+
 ## Como instalar (uma frase)
 
 1. Abra o app do Claude, na aba **Code**, em qualquer pasta.
